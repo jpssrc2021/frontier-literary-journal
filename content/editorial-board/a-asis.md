@@ -1,7 +1,8 @@
 ---
 title: Angelica Asis, MAEd
 position: Editorial Member
-institution: Department of Education, Philippines
+institution: DepEd Camarines Norte
+country: Philippines
 photo: /uploads/unnamed-1-.png
-display_order: 1
+display_order: 7
 ---
