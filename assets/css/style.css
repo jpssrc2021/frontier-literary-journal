@@ -123,3 +123,11 @@
 .maiden-issue-copy .fee-highlight{color:#e6c27c;font-weight:700;letter-spacing:.06em}
 .maiden-issue-copy .button{display:inline-flex;text-decoration:none;padding:15px 24px;font-weight:700}
 @media(max-width:700px){.maiden-issue-feature{grid-template-columns:1fr;padding:18px}.maiden-issue-feature>img{max-width:260px;margin:0 auto}.maiden-issue-copy{text-align:left}}
+
+.maiden-callout-on-submissions{display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:25px;align-items:center;padding:22px;margin:24px 0 34px;background:#f4f0e7;border:1px solid #d8b36e}
+.maiden-callout-on-submissions>img{width:100%;display:block;box-shadow:0 8px 24px #142b4525}
+.maiden-callout-on-submissions h3{font:600 27px "Playfair Display",serif;color:var(--navy);margin:8px 0 14px}
+.maiden-callout-on-submissions p{margin:0 0 12px;text-align:left}
+.maiden-callout-on-submissions .planned-date{font-weight:700;color:var(--navy)}
+.maiden-callout-on-submissions .fee-highlight{font-weight:700;color:#9b783f;letter-spacing:.04em}
+@media(max-width:650px){.maiden-callout-on-submissions{grid-template-columns:1fr}.maiden-callout-on-submissions>img{max-width:220px;margin:0 auto}}
