@@ -109,3 +109,10 @@
   .editor-photo{width:88px;height:88px;margin-bottom:9px}
   .editor-card h3{font-size:14px}
 }
+
+/* Clear call-to-action for maiden issue submissions */
+.maiden-form-cta{margin:26px 0 34px;padding:24px 26px;background:#f5f1e8;border-left:4px solid var(--gold);max-width:780px}
+.maiden-form-cta .maiden-form-intro{margin:0 0 12px;text-align:left}
+.maiden-form-cta .fee-highlight{font-weight:700;letter-spacing:.04em;color:var(--navy);margin:0 0 18px}
+.maiden-form-cta .button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;letter-spacing:.04em;padding:15px 24px;min-height:48px}
+.hero-actions{flex-wrap:wrap}
