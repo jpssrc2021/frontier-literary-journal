@@ -29,3 +29,23 @@ async function loadEditorialBoard(){
 }
 function initials(name){return String(name||'FLJ').split(/\\s+/).filter(Boolean).slice(0,2).map(x=>x.replace(/[^A-Za-z]/g,'').charAt(0)).join('').toUpperCase()||'FLJ';}
 loadEditorialBoard();
+/* Apply the logo selected in Decap CMS > Website Settings. */
+async function loadSiteBranding(){
+ const holder=document.getElementById('site-logo-wrap');
+ if(!holder)return;
+ try{
+  const response=await fetch('/content/site-settings.yml',{cache:'no-store'});
+  if(!response.ok)throw new Error('Site settings unavailable');
+  const settings=await response.text();
+  const match=settings.match(/^logo:\s*["']?([^\\r\\n"']+)["']?\s*$/m);
+  if(!match||!match[1].trim())return;
+  const logoPath=match[1].trim();
+  const image=document.createElement('img');
+  image.src=logoPath.startsWith('http')?logoPath:(logoPath.startsWith('/')?logoPath:'/'+logoPath);
+  image.alt='Frontier Literary Journal logo';
+  image.className='site-logo-image';
+  image.onload=()=>{holder.replaceChildren(image);holder.classList.add('has-logo');};
+  image.onerror=()=>{console.warn('FLJ logo image could not be loaded:',image.src);};
+ }catch(error){console.warn('FLJ branding could not be loaded:',error);}
+}
+loadSiteBranding();
