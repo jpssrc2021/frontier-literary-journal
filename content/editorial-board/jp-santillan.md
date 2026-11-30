@@ -1,7 +1,7 @@
 ---
-title: Dr. JP Santillan
+title: JP Santillan, PhD
 position: Editor-in-Chief, FLJ
 institution: Chairman, JPSSRC
-photo: /uploads/screenshot-2026-11-30-at-2.12.45 am.png
-display_order: 38
+photo: /uploads/santi.png
+display_order: 1
 ---
