@@ -67,3 +67,45 @@
 .brand-mark .site-logo-image{display:block;width:100%;height:100%;object-fit:contain}
 .brand-mark.has-logo .brand-fallback{display:none}
 @media(max-width:600px){.brand-mark.has-logo{width:46px;height:46px}}
+
+/* Compact circular editorial board portraits */
+.editorial-grid{
+  grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+  gap:22px 18px;
+  max-width:900px;
+  margin:28px auto 0;
+}
+.editor-card{
+  padding:0 8px 12px;
+  text-align:center;
+}
+.editor-photo{
+  width:112px;
+  height:112px;
+  aspect-ratio:1/1;
+  max-height:none;
+  border-radius:50%;
+  overflow:hidden;
+  margin:0 auto 12px;
+  border:3px solid #e6dcc8;
+  background:#f3efe7;
+}
+.editor-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+}
+.editor-photo span{font-size:30px}
+.editor-card h3{
+  font-size:15px;
+  line-height:1.3;
+  margin:0 0 5px;
+}
+.editor-position{font-size:11px;line-height:1.4}
+.editor-institution{font-size:10px;line-height:1.4}
+@media(max-width:600px){
+  .editorial-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+  .editor-photo{width:88px;height:88px;margin-bottom:9px}
+  .editor-card h3{font-size:14px}
+}
