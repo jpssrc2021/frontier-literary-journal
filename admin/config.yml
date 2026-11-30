@@ -26,6 +26,22 @@ collections:
           - { label: "Contact Email", name: "contact_email", widget: "string" }
           - { label: "Publisher", name: "publisher", widget: "string" }
           - { label: "Open Access Statement", name: "open_access_statement", widget: "text" }
+      - name: "maiden_issue"
+        label: "Maiden Issue — Call for Papers"
+        file: "content/maiden-issue.yml"
+        fields:
+          - { label: "Call Title", name: "call_title", widget: "string" }
+          - { label: "Issue Label", name: "issue_label", widget: "string" }
+          - { label: "Theme", name: "theme", widget: "string" }
+          - { label: "Theme Subtitle", name: "subtitle", widget: "string" }
+          - { label: "Call Description", name: "call_description", widget: "text" }
+          - { label: "About the Theme", name: "theme_description", widget: "text" }
+          - { label: "Accepted Genres", name: "accepted_genres", widget: "string" }
+          - { label: "Planned Publication Date", name: "publication_date", widget: "string" }
+          - { label: "Publication Status", name: "publication_status", widget: "select", options: ["Forthcoming", "Published"], default: "Forthcoming" }
+          - { label: "Cover Image", name: "cover_image", widget: "image" }
+          - { label: "Submission Form URL", name: "submission_url", widget: "string" }
+          - { label: "Fee Notice", name: "fee_notice", widget: "string" }
       - name: "maiden_submission"
         label: "Maiden Issue Submission Form"
         file: "content/maiden-submission.yml"
