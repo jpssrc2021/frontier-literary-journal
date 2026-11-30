@@ -1,5 +1,5 @@
 ---
-title: AF Asis, LPT, EdD (c)
+title: AF Asis, EdD (c)
 position: Editorial Member
 institution: DepEd Camarines Norte
 country: Philippines
