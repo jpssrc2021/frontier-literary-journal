@@ -10,3 +10,54 @@
 .editor-institution{font-size:11px;color:var(--muted);margin:0}
 @media(max-width:800px){.editorial-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 @media(max-width:420px){.editorial-grid{gap:14px}.editor-card h3{font-size:17px}.editor-photo{aspect-ratio:3/4}}
+
+/* Editorial reading layout: justified body copy, with headings and navigation kept left-aligned. */
+.section-content > p,
+.section-content li,
+.notice,
+.issue-grid article p {
+  text-align: justify;
+  text-align-last: start;
+  hyphens: auto;
+  line-height: 1.85;
+}
+.section-content > p {
+  max-width: 780px;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+.section-content ul,
+.section-content ol {
+  padding-left: 1.35rem;
+}
+.section-content li {
+  padding-left: .15rem;
+  margin-bottom: 8px;
+}
+.section-content h2,
+.section-content h3,
+.section-label,
+.eyebrow,
+.hero-lead,
+.editor-card,
+.editor-list,
+.genre-grid,
+.site-nav,
+.site-footer {
+  text-align: left;
+}
+.editor-card,
+.editor-card h3,
+.editor-position,
+.editor-institution {
+  text-align: center;
+}
+.hero-lead { line-height: 1.7; }
+@media (max-width: 600px) {
+  .section-content > p,
+  .section-content li,
+  .notice,
+  .issue-grid article p {
+    line-height: 1.75;
+  }
+}
