@@ -1,6 +1,8 @@
 ---
-title: "C. T. Plaza"
-position: "Editorial Member"
-institution: "Department of Education"
-display_order: 2
+title: Cristopher T. Plaza, EdD (c)
+position: Editorial Member, FLJ
+institution: University of Nueva Caceres
+country: Philippines
+photo: /uploads/unnamed-2-.png
+display_order: 4
 ---
