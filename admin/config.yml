@@ -1,0 +1,107 @@
+backend:
+  name: github
+  repo: jpssrc2021/frontier-literary-journal
+  branch: main
+  base_url: https://YOUR-OAUTH-WORKER.workers.dev
+  auth_endpoint: auth
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+publish_mode: simple
+site_url: https://frontier-literary-journal.pages.dev
+display_url: https://frontier-literary-journal.pages.dev
+
+collections:
+  - name: "site"
+    label: "Website Settings"
+    files:
+      - name: "settings"
+        label: "Branding and Contact"
+        file: "content/site-settings.yml"
+        fields:
+          - { label: "Journal Name", name: "journal_name", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Logo", name: "logo", widget: "image", required: false }
+          - { label: "Contact Email", name: "contact_email", widget: "string" }
+          - { label: "Publisher", name: "publisher", widget: "string" }
+          - { label: "Open Access Statement", name: "open_access_statement", widget: "text" }
+  - name: "pages"
+    label: "Website Pages"
+    files:
+      - name: "about"
+        label: "About the Journal"
+        file: "content/about.md"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Body", name: "body", widget: "markdown" }
+      - name: "scope"
+        label: "Aims and Scope"
+        file: "content/scope.md"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Body", name: "body", widget: "markdown" }
+      - name: "policies"
+        label: "Publication Policies"
+        file: "content/policies.md"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Body", name: "body", widget: "markdown" }
+      - name: "submissions"
+        label: "Instructions for Authors"
+        file: "content/submissions.md"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Body", name: "body", widget: "markdown" }
+  - name: "editorial"
+    label: "Editorial Board"
+    folder: "content/editorial-board"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Name", name: "title", widget: "string" }
+      - { label: "Position", name: "position", widget: "string" }
+      - { label: "Institution", name: "institution", widget: "string", required: false }
+      - { label: "Country", name: "country", widget: "string", required: false }
+      - { label: "Photo", name: "photo", widget: "image", required: false }
+      - { label: "Display Order", name: "display_order", widget: "number", value_type: "int", default: 10 }
+      - { label: "Biography", name: "body", widget: "markdown", required: false }
+  - name: "issues"
+    label: "Journal Issues"
+    folder: "content/issues"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Issue Title", name: "title", widget: "string" }
+      - { label: "Volume", name: "volume", widget: "string" }
+      - { label: "Issue Number", name: "issue_number", widget: "string" }
+      - { label: "Publication Date", name: "publication_date", widget: "datetime", required: false }
+      - { label: "Cover Image", name: "cover", widget: "image", required: false }
+      - { label: "Status", name: "status", widget: "select", options: ["Forthcoming", "Published"], default: "Forthcoming" }
+      - { label: "Description", name: "body", widget: "markdown", required: false }
+  - name: "articles"
+    label: "Published Works"
+    folder: "content/articles"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Author", name: "author", widget: "string" }
+      - { label: "Article Type", name: "article_type", widget: "select", options: ["Poetry", "Short Fiction", "Creative Nonfiction", "Flash Fiction", "Literary Criticism", "Visual and Hybrid Work", "Other"] }
+      - { label: "Abstract or Description", name: "description", widget: "text", required: false }
+      - { label: "Issue", name: "issue", widget: "relation", collection: "issues", search_fields: ["title"], value_field: "title", display_fields: ["title"], required: false }
+      - { label: "PDF File", name: "pdf", widget: "file", required: false }
+      - { label: "Publication Date", name: "publication_date", widget: "datetime", required: false }
+      - { label: "Full Text / Notes", name: "body", widget: "markdown", required: false }
+  - name: "announcements"
+    label: "Calls and Announcements"
+    folder: "content/announcements"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Announcement Type", name: "announcement_type", widget: "select", options: ["Call for Papers", "News", "Deadline", "Other"] }
+      - { label: "Date", name: "date", widget: "datetime" }
+      - { label: "Expiry Date", name: "expiry_date", widget: "datetime", required: false }
+      - { label: "Featured Image", name: "image", widget: "image", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
