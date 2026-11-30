@@ -2,43 +2,55 @@
 title: "Instructions for Authors"
 ---
 
-Thank you for your interest in publishing with Frontier Literary Journal, a creative publication under JPSSRC Publishing (NBDB Registered). The journal welcomes poetry, short stories, essays, and other literary forms that celebrate imagination, diversity, and human experience across cultures. Please read the submission guidelines carefully before completing the Google Form Submission.
+Thank you for your interest in publishing with Frontier Literary Journal (FLJ), a creative publication under JPSSRC Publishing. FLJ welcomes poetry, short stories, flash fiction, essays, and other creative literary works in English or Filipino. Translated works are welcome provided proper credit is given to the original author.
 
-## Submission Guidelines
+## 1. Eligible Works
 
-### 1. Eligible Works
-We accept poems, short stories, flash fiction, essays, and other creative literary works written in English or Filipino. Translated works are also welcome, provided proper credit is given to the original author.
+We accept poems, short stories, flash fiction, essays, and other creative literary works. Translated works may be submitted provided the original author is properly credited and the submitter has the necessary permission.
 
-### 2. Originality Requirement
-All submissions must be original and unpublished. Works that have appeared on social media, blogs, or other platforms will not be accepted. Each submission will undergo a Turnitin originality check to ensure authenticity and integrity.
+## 2. Originality and Prior Publication
 
-- The similarity index must not exceed 10%.
-- AI-generated or AI-assisted content is strictly prohibited and will result in automatic disqualification.
+All submissions must be the author's original work and must not have been previously published in print, online, on blogs, or on social media. Authors are responsible for ensuring that they hold the rights and permissions for all material included in their submissions.
 
-### 3. File Format and Manuscript Preparation
-Submit your manuscript in Microsoft Word (.docx) or Google Docs format.
+Submissions may be screened for similarity and originality. Any concerns will be evaluated by the editorial team; a similarity score should not be treated as the sole basis for an editorial decision.
 
-- Font: Times New Roman, size 12, double-spaced.
-- Include the title of the work, the author's full name or pen name, and a short bio (50–100 words) at the end of the document.
-- Indicate your affiliation (e.g., school, organization, or country).
-- You may include a brief author's note (optional) about the inspiration or context of the work.
+## 3. Use of Artificial Intelligence (AI)
 
-### 4. Number of Submissions
-Authors may submit up to three (3) poems or one (1) short story or essay per issue.
+FLJ permits the responsible use of generative AI and AI-assisted tools in the preparation of submissions, provided that authors disclose such use fully and accurately.
 
-### 5. Submission Process
-Complete the Google Form and upload your manuscript. The existing instructions state that:
+Authors must declare whether AI tools were used; identify each tool; explain the purpose and extent of its use (such as brainstorming, language editing, translation assistance, or drafting); identify the parts of the work affected; and confirm that the author reviewed, verified, and takes full responsibility for the final submitted work.
 
-- An acknowledgment email will be sent within 24 hours confirming receipt.
-- The review process takes 5–10 days and includes editorial evaluation of originality, literary quality, and thematic relevance.
-- Authors of accepted works will be notified through email.
+AI tools must not be listed as authors. Authors remain responsible for factual accuracy, originality, permissions, privacy, and compliance with applicable copyright and ethical standards. Undisclosed or misleading declarations may result in the submission being returned or rejected.
 
-### 6. Publication and Fees
-Submission is completely free. Only accepted works will be subject to a publication fee of ₱500 (local authors) or $10 (foreign authors). This fee helps support the maintenance of the journal's website, editing services, and official registration costs (ISSN and ISBN for print editions).
+## 4. Manuscript Preparation
 
-The journal is published quarterly, with occasional special issues dedicated to specific literary themes.
+Submit the manuscript in Microsoft Word (.docx) format unless the submission form specifies otherwise.
 
-### 7. Copyright and Rights
-Authors retain full copyright ownership of their works. By submitting, authors grant Frontier Literary Journal the non-exclusive right to publish and archive their work in both online (ISSN) and print (ISBN) formats.
+- Font: Times New Roman, 12-point, double-spaced.
+- Include the title of the work and the author's full name or pen name.
+- Include the author's affiliation (e.g., school, organization, or country).
+- Include a short author biography of 50–100 words at the end of the document.
+- An author's note about the inspiration or context of the work is optional.
 
-*The Google Form submission URL was not exposed in the publicly retrievable page text. Add the confirmed form link to this entry before publishing the final author-facing page.*
+## 5. Submission Limit
+
+Authors may submit up to three (3) poems or one (1) short story or essay per issue. Submit separate entries for different works if requested by the online form.
+
+## 6. Submission Process
+
+1. Complete the official FLJ Google Form submission form.
+2. Provide accurate author and manuscript details.
+3. Upload the manuscript file and complete the AI-use declaration.
+4. Submit the form and keep a copy of the confirmation message for your records.
+5. The editorial office will acknowledge receipt by email. The editorial team will screen submissions for completeness, originality, literary quality, and relevance to the journal.
+6. Authors will be notified by email when an editorial decision has been made.
+
+The Google Form link and the current submission window will be posted on the FLJ website when finalized.
+
+## 7. Publication Fees — Maiden Issue
+
+There is **no submission fee and no publication fee for works accepted for the maiden issue** of Frontier Literary Journal. Any fee policy for succeeding issues, if applicable, will be announced clearly before submissions open for those issues. Authors should not make any payment for the maiden issue.
+
+## 8. Copyright and Publication Rights
+
+Authors retain copyright ownership of their works. By submitting, authors grant FLJ permission to publish and archive accepted works in the journal's online and/or print editions. The specific publication license and any reuse terms will be stated in the journal's formal publication policies and communicated to authors before publication.
