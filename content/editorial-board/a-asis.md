@@ -1,5 +1,5 @@
 ---
-title: Angelica Asis, MAEd
+title: AF Asis, EdD (c)
 position: Editorial Member
 institution: DepEd Camarines Norte
 country: Philippines
