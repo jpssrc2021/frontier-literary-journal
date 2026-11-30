@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10243b"/><stop offset=".58" stop-color="#1c4160"/><stop offset="1" stop-color="#d49b55"/></linearGradient>
+ <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0bd"/><stop offset="1" stop-color="#d99b4d"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2d28b"/><stop offset="1" stop-color="#b9853d"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<rect width="900" height="1200" fill="url(#bg)"/>
+<circle cx="450" cy="775" r="155" fill="#f5c878" opacity=".38" filter="url(#glow)"/>
+<circle cx="450" cy="775" r="82" fill="url(#sun)"/>
+<path d="M0 790 L160 620 270 730 405 555 560 735 700 590 900 780V1200H0Z" fill="#20364b"/>
+<path d="M0 865 L180 730 320 850 500 675 670 860 810 710 900 790V1200H0Z" fill="#122a42"/>
+<path d="M0 970 Q180 850 340 960 T680 930 T900 900V1200H0Z" fill="#0d2035"/>
+<path d="M0 1040 Q200 980 360 1045 T700 1010 T900 1030" fill="none" stroke="#c89b58" stroke-width="5" opacity=".8"/>
+<rect x="54" y="54" width="792" height="1092" rx="3" fill="none" stroke="#d8b36e" stroke-width="3"/>
+<text x="450" y="145" fill="#f3e7cf" font-family="Georgia,serif" font-size="27" letter-spacing="8" text-anchor="middle">FRONTIER LITERARY JOURNAL</text>
+<path d="M300 180H600" stroke="#d8b36e" stroke-width="2"/>
+<text x="450" y="270" fill="#e2bd79" font-family="Georgia,serif" font-size="28" font-style="italic" text-anchor="middle" letter-spacing="5">MAIDEN ISSUE</text>
+<text x="450" y="410" fill="#fffaf0" font-family="Georgia,serif" font-size="92" font-weight="bold" text-anchor="middle" letter-spacing="1">BEYOND</text>
+<text x="450" y="510" fill="#fffaf0" font-family="Georgia,serif" font-size="92" font-weight="bold" text-anchor="middle" letter-spacing="1">BORDERS</text>
+<text x="450" y="570" fill="#f0c77d" font-family="Georgia,serif" font-size="38" font-style="italic" text-anchor="middle">Stories That Connect Us</text>
+<path d="M280 600Q450 640 620 600" fill="none" stroke="#d8b36e" stroke-width="3"/>
+<text x="450" y="1090" fill="#f8edda" font-family="Georgia,serif" font-size="27" text-anchor="middle" letter-spacing="5">VOLUME 1 · ISSUE 1</text>
+<text x="450" y="1130" fill="#e5c17e" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" letter-spacing="6">APRIL 2027</text>
+</svg>
