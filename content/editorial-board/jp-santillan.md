@@ -1,6 +1,7 @@
 ---
-title: "J. P. Santillan"
-position: "Editor-in-Chief"
-institution: "Camarines Norte State College"
-display_order: 7
+title: Dr. JP Santillan
+position: Editor-in-Chief, FLJ
+institution: Chairman, JPSSRC
+photo: /uploads/screenshot-2026-11-30-at-2.12.45 am.png
+display_order: 38
 ---
