@@ -3,7 +3,7 @@ backend:
   repo: jpssrc2021/frontier-literary-journal
   branch: main
   base_url: https://flj-cms-auth.jpssrc2021.workers.dev
-  auth_endpoint: auth
+  auth_endpoint: /auth
 
 media_folder: "uploads"
 public_folder: "/uploads"
