@@ -2,7 +2,7 @@ backend:
   name: github
   repo: jpssrc2021/frontier-literary-journal
   branch: main
-  base_url: https://YOUR-OAUTH-WORKER.workers.dev
+  base_url: https://flj-cms-auth.jpssrc2021.workers.dev
   auth_endpoint: auth
 
 media_folder: "uploads"
