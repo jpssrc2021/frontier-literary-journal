@@ -1,5 +1,5 @@
 ---
-title: "JM Magsael"
+title: "Mr. JM Magsael"
 position: "Managing Editor"
 institution: ""
 country: "Philippines"
