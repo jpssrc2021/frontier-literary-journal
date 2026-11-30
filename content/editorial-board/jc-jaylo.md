@@ -1,6 +1,8 @@
 ---
-title: "J. C. Jaylo"
-position: "Editorial Member"
-institution: "Camarines Norte State College"
-display_order: 5
+title: JC Jaylo, MAEd
+position: Editorial Member, FLJ
+institution: University of Camarines Norte
+country: Philippines
+photo: /uploads/screenshot-2026-11-30-at-10.54.07 pm.png
+display_order: 7
 ---
