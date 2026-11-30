@@ -63,7 +63,7 @@ export default {
       const code = url.searchParams.get("code");
       const returnedState = url.searchParams.get("state");
       const cookie = request.headers.get("Cookie") || "";
-      const savedState = cookie.match(/(?:^|;\\s*)oauth_state=([^;]+)/)?.[1];
+      const savedState = cookie.match(/(?:^|;\s*)oauth_state=([^;]+)/)?.[1];
 
       if (!code || !returnedState || !savedState || returnedState !== savedState) {
         return new Response("OAuth verification failed. Close this window and try again.", {
