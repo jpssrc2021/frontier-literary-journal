@@ -45,7 +45,7 @@ Authors may submit up to three (3) poems or one (1) short story or essay per iss
 5. The editorial office will acknowledge receipt by email. The editorial team will screen submissions for completeness, originality, literary quality, and relevance to the journal.
 6. Authors will be notified by email when an editorial decision has been made.
 
-Complete the official [FLJ Maiden Issue Submission Form](https://docs.google.com/forms/d/e/1FAIpQLScaPgDqdN8lsS_KZXXbb-MM7ZyGHTK21ZltsmVcSJsfK6TLXw/viewform). The form will open in a new page.
+Submit your manuscript through the official [FLJ Maiden Issue Submission Form](https://docs.google.com/forms/d/e/1FAIpQLScaPgDqdN8lsS_KZXXbb-MM7ZyGHTK21ZltsmVcSJsfK6TLXw/viewform).
 
 ## 7. Publication Fees — Maiden Issue
 
