@@ -15,23 +15,31 @@ async function loadEditorialBoard(){const target=document.getElementById('editor
       const response=await fetch(RAW+'content/editorial-board/'+filename,{cache:'no-store'});
       if(!response.ok)throw new Error('Unable to load '+filename+' ('+response.status+')');
       const parsed=splitFrontMatter(await response.text());
-      return{...parsed.meta,slug:filename.replace(/\.md$/,'')};
+      return{...parsed.meta,slug:filename.replace(/\\.md$/,'')};
     }));
     const people=results.filter(x=>x.status==='fulfilled').map(x=>x.value);
     const failed=results.filter(x=>x.status==='rejected');
     if(failed.length)console.warn('Some FLJ editorial profiles could not be loaded:',failed.map(x=>x.reason));
     people.sort((a,b)=>(Number(a.display_order||99)-Number(b.display_order||99))||String(a.title||'').localeCompare(String(b.title||'')));
     target.innerHTML='';
-    people.forEach(p=>{
-      const card=document.createElement('article');card.className='editor-card';
+    const leadership=document.createElement('div');leadership.className='editorial-leadership';
+    const members=document.createElement('div');members.className='editorial-members';
+    const makeCard=(p,isLeader)=>{
+      const card=document.createElement('article');card.className='editor-card'+(isLeader?' editor-leader-card':'');
       const photo=document.createElement('div');photo.className='editor-photo';
       if(p.photo){const img=document.createElement('img');img.src=p.photo.startsWith('http')?p.photo:(p.photo.startsWith('/')?p.photo:'/'+p.photo);img.alt='Portrait of '+(p.title||'editor');img.loading='lazy';img.onerror=()=>{photo.textContent=initials(p.title);};photo.append(img);}else photo.textContent=initials(p.title);
       const n=document.createElement('h3');n.textContent=p.title||'Editorial Team';
       const role=document.createElement('p');role.className='editor-position';role.textContent=p.position||'Editorial Member';
       card.append(photo,n,role);
       if(p.institution){const inst=document.createElement('p');inst.className='editor-institution';inst.textContent=p.institution;card.append(inst);}
-      target.append(card);
-    });
+      return card;
+    };
+    const leaders=people.filter(p=>/^(Editor-in-Chief|Managing Editor)/i.test(String(p.position||'')));
+    const editorialMembers=people.filter(p=>!leaders.includes(p));
+    leaders.forEach(p=>leadership.append(makeCard(p,true)));
+    editorialMembers.forEach(p=>members.append(makeCard(p,false)));
+    if(leaders.length){const heading=document.createElement('h3');heading.className='editorial-group-heading';heading.textContent='Journal Leadership';target.append(heading,leadership);}
+    if(editorialMembers.length){const heading=document.createElement('h3');heading.className='editorial-group-heading editorial-members-heading';heading.textContent='Editorial Members';target.append(heading,members);}
     if(!people.length)target.innerHTML='<p class="editorial-error">Editorial profiles could not be loaded. Please refresh the page or try again later.</p>';
     else if(failed.length){const note=document.createElement('p');note.className='editorial-note';note.textContent='Some editorial profiles are temporarily unavailable.';target.append(note);}
   }catch(e){console.error('Editorial board load failed',e);target.innerHTML='<p class="editorial-error">Editorial profiles could not be loaded. Please refresh the page or try again later.</p>';}
