@@ -26,6 +26,12 @@ collections:
           - { label: "Contact Email", name: "contact_email", widget: "string" }
           - { label: "Publisher", name: "publisher", widget: "string" }
           - { label: "Open Access Statement", name: "open_access_statement", widget: "text" }
+      - name: "editorial_member_policy"
+        label: "Policy — Editorial Team Publications"
+        file: "content/editorial-team-publication-policy.md"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Policy Content", name: "body", widget: "markdown" }
       - name: "maiden_issue"
         label: "Maiden Issue — Call for Papers"
         file: "content/maiden-issue.yml"
