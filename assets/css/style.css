@@ -219,3 +219,48 @@
 @media(max-width:380px){
   .editorial-leadership{grid-template-columns:1fr;}
 }
+
+
+/* Compact editorial board: retain leadership emphasis while reducing vertical space. */
+#editorial-grid{max-width:100%;margin:22px 0 0}
+.editorial-group-heading{font-size:11px;letter-spacing:.13em;margin-bottom:12px}
+.editorial-leadership{
+  max-width:620px;
+  gap:14px;
+  margin-bottom:24px;
+}
+.editorial-leadership .editor-leader-card{
+  padding:15px 12px 13px;
+}
+.editor-leader-card .editor-photo{
+  width:104px;height:104px;margin-bottom:10px;
+}
+.editor-leader-card h3{font-size:17px;margin-bottom:4px}
+.editor-leader-card .editor-position{font-size:11px;margin-bottom:3px}
+.editor-leader-card .editor-institution{font-size:10px;line-height:1.45}
+.editorial-members-heading{padding-top:17px;margin-bottom:12px}
+.editorial-members{
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  max-width:100%;
+  gap:16px 12px;
+}
+.editorial-members .editor-card{padding:0 3px 8px}
+.editorial-members .editor-photo{
+  width:76px;height:76px;margin-bottom:8px;border-width:2px;
+}
+.editorial-members .editor-card h3{font-size:13px;line-height:1.25;margin-bottom:4px}
+.editorial-members .editor-position{font-size:10px;line-height:1.3;margin-bottom:3px}
+.editorial-members .editor-institution{font-size:9px;line-height:1.35}
+@media(max-width:800px){
+  .editorial-members{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media(max-width:600px){
+  .editorial-leadership{max-width:100%;gap:10px;margin-bottom:20px}
+  .editor-leader-card .editor-photo{width:88px;height:88px}
+  .editor-leader-card h3{font-size:15px}
+  .editorial-members{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px}
+  .editorial-members .editor-photo{width:68px;height:68px}
+}
+@media(max-width:380px){
+  .editorial-members{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
