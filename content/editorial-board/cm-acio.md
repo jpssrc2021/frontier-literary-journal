@@ -1,5 +1,5 @@
 ---
-title: CM Acio, LPT, PhD
+title: CM Acio, PhD
 position: Editorial Member, FLJ
 institution: University of Camarines Norte
 country: Philippines
